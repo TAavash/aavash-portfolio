@@ -17,6 +17,7 @@ import {
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa6';
 import { TbUxCircle } from 'react-icons/tb';
+import { CanvaIcon } from '../components/CanvaIcon';
 
 export const HERO_METRICS = [
   { value: "-30%", label: "Query Latency", sub: "Database optimization" },
@@ -60,6 +61,7 @@ export const TECH_GROUPS = [
       { name: "Dart", icon: SiDart, color: "#0175C2" },
       { name: "Figma", icon: SiFigma, color: "#F24E1E" },
       { name: "UI/UX Design", icon: TbUxCircle, color: "#A855F7" },
+      { name: "Canva", icon: CanvaIcon, color: "#07B9CE" },
     ],
   },
 ];
@@ -81,19 +83,19 @@ export const PROJECTS = [
     description:
       "Full-stack cataloging, checkout, and resource tracking platform with 30% faster database queries.",
     tech: ["React", "Laravel", "MySQL", "Tailwind CSS"],
-    // image: '/projects/library.png',
+    // image: '/src/assets/projects/library.png',
     liveUrl: "#",
     githubUrl: "#",
   },
   {
-    id: "plant-me",
-    title: "Plant Me",
+    id: "futsal-bookiing",
+    title: "Futsal Booking System",
     category: "Web Dev",
     role: "Developer",
     description:
-      "Gamified AI-based self-plant representation web application with interactive flows.",
-    tech: ["Next.js", "Node.js", "MySQL", "Tailwind CSS"],
-    // image: '/projects/plant-me.png',
+      "Responsive futsal booking platform built with mobile-first discovery, area filtering, pricing cards, and court reservation flows.",
+    tech: ["React", "Node", "MongoDB", "Tailwind CSS"],
+    image: '/src/assets/projects/futsal-booking-system.jpeg',
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -105,19 +107,7 @@ export const PROJECTS = [
     description:
       "Online jigsaw puzzle web game built with responsive UI and full-stack backend.",
     tech: ["Next.js", "MongoDB", "Node.js", "Express"],
-    // image: '/projects/nepazuru.png',
-    liveUrl: "#",
-    githubUrl: "#",
-  },
-  {
-    id: "pcps-website",
-    title: "PCPS College Website",
-    category: "Web Dev",
-    role: "Migration Lead",
-    description:
-      "Migrated a compromised WordPress site to a custom secure build, lifting engagement 25%+.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    // image: '/projects/pcps.png',
+    image: '/src/assets/projects/nepazuru-game.jpeg',
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -129,7 +119,7 @@ export const PROJECTS = [
     description:
       "Web-based platform for searching rooms, checking availability, and managing reservations.",
     tech: ["Java", "MySQL"],
-    // image: '/projects/hotel.png',
+    image: '/src/assets/projects/hotel-booking.jpeg',
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -141,7 +131,7 @@ export const PROJECTS = [
     description:
       "Ride booking and management system enabling users to schedule taxis and track trips.",
     tech: ["Python", "MySQL"],
-    // image: '/projects/taxi.png',
+    image: '/src/assets/projects/taxi-booking.jpeg',
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -153,7 +143,7 @@ export const PROJECTS = [
     description:
       "Elder-focused mobile app with health tracking, voice commands, and service booking.",
     tech: ["Flutter", "Dart", "Firebase"],
-    // image: '/projects/age-well.png',
+    image: '/src/assets/projects/agewell.jpeg',
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -165,7 +155,7 @@ export const PROJECTS = [
     description:
       "End-to-end mobile UX flows, navigation, onboarding, dashboards, and roadmaps.",
     tech: ["Figma", "Design System", "Wireframes"],
-    // image: '/projects/garden-sewa.png',
+    image: '/src/assets/projects/garden-sewa.jpeg',
     liveUrl: "#",
     githubUrl: "#",
   },

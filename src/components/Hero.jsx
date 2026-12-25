@@ -1,5 +1,5 @@
-import { ArrowRight, MapPin } from 'lucide-react';
-import { HERO_METRICS } from '../constants';
+import { MapPin } from "lucide-react";
+import { HERO_METRICS } from "../constants";
 
 export default function Hero() {
   return (
@@ -25,17 +25,17 @@ export default function Hero() {
             cohesive visual brands from concept to deployment.
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/20 transition hover:opacity-95"
+              className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-400 via-indigo-500 to-fuchsia-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:opacity-95"
             >
-              View Case Studies
-              <ArrowRight className="h-4 w-4" />
+              View Case Studies →
             </a>
+
             <a
               href="#/freelance"
-              className="inline-flex items-center rounded-xl border border-slate-700 bg-slate-900/70 px-5 py-3 text-sm font-semibold text-slate-200 transition hover:border-indigo-500/60 hover:text-white"
+              className="inline-flex items-center rounded-xl border border-slate-700/90 bg-slate-900/80 px-5 py-2.5 text-sm font-medium text-slate-200 transition hover:border-sky-400/50 hover:text-white"
             >
               Hire / Freelance
             </a>
@@ -62,8 +62,12 @@ export default function Hero() {
       <div className="mt-14 grid gap-4 sm:grid-cols-3">
         {HERO_METRICS.map((m) => (
           <div key={m.label} className="card-glass rounded-2xl p-6">
-            <div className="text-3xl font-extrabold text-gradient">{m.value}</div>
-            <div className="mt-1 text-sm font-semibold text-white">{m.label}</div>
+            <div className="text-3xl font-extrabold text-gradient">
+              {m.value}
+            </div>
+            <div className="mt-1 text-sm font-semibold text-white">
+              {m.label}
+            </div>
             <div className="text-xs text-slate-400">{m.sub}</div>
           </div>
         ))}
