@@ -18,6 +18,15 @@ import {
 import { FaJava } from 'react-icons/fa6';
 import { TbUxCircle } from 'react-icons/tb';
 import { CanvaIcon } from '../components/CanvaIcon';
+import futsalImg from '../assets/projects/futsal-booking-system.jpeg';
+import nepazuruImg from '../assets/projects/nepazuru-game.jpeg';
+import hotelImg from '../assets/projects/hotel-booking.jpeg';
+import taxiImg from '../assets/projects/taxi-booking.jpeg';
+import ageWellImg from '../assets/projects/agewell.jpeg';
+import gardenSewaImg from '../assets/projects/garden-sewa.jpeg';
+import sriyogApp from '../assets/projects/sriyog-app.png';
+import libraryMng from '../assets/projects/library-management.png';
+import branding from '../assets/projects/branding.png';
 
 export const HERO_METRICS = [
   { value: "-30%", label: "Query Latency", sub: "Database optimization" },
@@ -83,7 +92,7 @@ export const PROJECTS = [
     description:
       "Full-stack cataloging, checkout, and resource tracking platform with 30% faster database queries.",
     tech: ["React", "Laravel", "MySQL", "Tailwind CSS"],
-    // image: '/src/assets/projects/library.png',
+    image: libraryMng,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -95,7 +104,7 @@ export const PROJECTS = [
     description:
       "Responsive futsal booking platform built with mobile-first discovery, area filtering, pricing cards, and court reservation flows.",
     tech: ["React", "Node", "MongoDB", "Tailwind CSS"],
-    image: '/src/assets/projects/futsal-booking-system.jpeg',
+    image: futsalImg,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -107,7 +116,7 @@ export const PROJECTS = [
     description:
       "Online jigsaw puzzle web game built with responsive UI and full-stack backend.",
     tech: ["Next.js", "MongoDB", "Node.js", "Express"],
-    image: '/src/assets/projects/nepazuru-game.jpeg',
+    image: nepazuruImg,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -119,7 +128,7 @@ export const PROJECTS = [
     description:
       "Web-based platform for searching rooms, checking availability, and managing reservations.",
     tech: ["Java", "MySQL"],
-    image: '/src/assets/projects/hotel-booking.jpeg',
+    image: hotelImg,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -131,7 +140,7 @@ export const PROJECTS = [
     description:
       "Ride booking and management system enabling users to schedule taxis and track trips.",
     tech: ["Python", "MySQL"],
-    image: '/src/assets/projects/taxi-booking.jpeg',
+    image: taxiImg,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -143,7 +152,7 @@ export const PROJECTS = [
     description:
       "Elder-focused mobile app with health tracking, voice commands, and service booking.",
     tech: ["Flutter", "Dart", "Firebase"],
-    image: '/src/assets/projects/agewell.jpeg',
+    image: ageWellImg,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -155,7 +164,7 @@ export const PROJECTS = [
     description:
       "End-to-end mobile UX flows, navigation, onboarding, dashboards, and roadmaps.",
     tech: ["Figma", "Design System", "Wireframes"],
-    image: '/src/assets/projects/garden-sewa.jpeg',
+    image: gardenSewaImg,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -167,7 +176,7 @@ export const PROJECTS = [
     description:
       "Rebranding and mobile app redesign covering catalog browsing and profile flows.",
     tech: ["Figma", "Prototyping", "UI/UX"],
-    // image: '/projects/sriyog.png',
+    image: sriyogApp,
     liveUrl: "#",
     githubUrl: "#",
   },
@@ -179,7 +188,7 @@ export const PROJECTS = [
     description:
       "Logos, social media kits, posters, and brand identity assets crafted for digital products.",
     tech: ["Branding", "Logo Design", "Typography"],
-    // image: '/projects/branding.png',
+    image: branding,
     liveUrl: "#",
     githubUrl: "#",
   },
